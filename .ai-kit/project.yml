@@ -1,0 +1,16 @@
+schemaVersion: 1
+name: pine-ts
+kind: library
+stack:
+  - node-typescript
+commands:
+  test:
+    - ["pnpm", "test"]
+  lint:
+    - ["pnpm", "lint"]
+  typecheck:
+    - ["pnpm", "typecheck"]
+  build:
+    - ["pnpm", "build"]
+release:
+  channel: npm
